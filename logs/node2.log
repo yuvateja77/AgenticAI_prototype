@@ -1,0 +1,5 @@
+[INFO] gNodeB-15 connected to AMF
+[WARN] UE session retry count exceeded
+[ERROR] GTP-U tunnel establishment failure
+[ERROR] High latency detected on N3 interface
+[CRITICAL] Packet retransmission threshold exceeded

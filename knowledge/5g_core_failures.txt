@@ -1,0 +1,11 @@
+GTP-U tunnel failure:
+Usually occurs due to UPF misconfiguration or transport layer issues.
+Resolution: Verify UPF routing tables and tunnel endpoint configuration.
+
+High packet drop rate:
+May indicate congestion, buffer overflow, or radio interference.
+Resolution: Analyze RLC buffer and QoS settings.
+
+Core network signaling delay:
+Caused by overload in AMF or SMF nodes.
+Resolution: Monitor signaling load and optimize network slice resources.

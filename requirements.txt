@@ -1,0 +1,9 @@
+langchain
+langchain-text-splitters
+wikipedia 
+langchain-community 
+langchain-openai
+langchain-anthropic
+python-dotenv
+pydantic
+duckduckgo-search

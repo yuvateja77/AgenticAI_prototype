@@ -1,0 +1,5 @@
+[INFO] gNodeB-12 started successfully
+[WARN] Packet drop rate increased to 7%
+[ERROR] N2 interface timeout detected
+[ERROR] AMF authentication failure for UE-4578
+[CRITICAL] Core network signaling delay exceeded threshold

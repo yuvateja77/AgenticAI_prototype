@@ -1,0 +1,11 @@
+N2 interface timeout:
+Often caused by signaling congestion between gNodeB and AMF.
+Resolution: Check SCTP configuration and core signaling load.
+
+AMF authentication failure:
+Typically due to misconfigured subscriber data or AUSF communication issues.
+Resolution: Verify subscriber profile and authentication server.
+
+UE session retry exceeded:
+Indicates instability in RRC layer or handover issues.
+Resolution: Check radio link quality and handover configurations.

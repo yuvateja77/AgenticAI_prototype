@@ -1,0 +1,7 @@
+UE authentication failure:
+Occurs when subscriber authentication fails with AMF or AUSF.
+Resolution: Check subscriber credentials and retry authentication process.
+
+RRC connection drop:
+Indicates radio link issues or mobility misconfigurations.
+Resolution: Inspect RRC logs and verify handover parameters.
